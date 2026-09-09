@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "744125787705",
+    "project_id": "app-9a9a8f98",
+    "storage_bucket": "app-9a9a8f98.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744125787705:android:295cc3eba51863a09027e8",
+        "android_client_info": {
+          "package_name": "com.nexacall.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkLxPzq5GZEz46mMVFOsOKGqOCBQp2TxI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

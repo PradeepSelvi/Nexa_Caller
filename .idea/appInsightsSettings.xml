@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.nexacall.app" />
+                  <option name="mobileSdkAppId" value="1:744125787705:android:295cc3eba51863a09027e8" />
+                  <option name="projectId" value="app-9a9a8f98" />
+                  <option name="projectNumber" value="744125787705" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
